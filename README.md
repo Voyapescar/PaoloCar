@@ -33,15 +33,11 @@ Modern Vehicle Rental Platform • Fleet Management • Online Booking
 
 <div align="center">
 
-<!-- Reemplaza estos links por screenshots reales -->
-
-<img width="1415" height="952" alt="image" src="https://github.com/user-attachments/assets/d49852e7-db6b-40d5-b203-c6cd7d30faca" />
-
+<img width="1415" height="952" src="https://github.com/user-attachments/assets/d49852e7-db6b-40d5-b203-c6cd7d30faca"/>
 
 <br><br>
 
-<img width="1346" height="945" alt="image" src="https://github.com/user-attachments/assets/95ad125b-be8a-4d80-bb8f-97b387152ed6" />
-
+<img width="1346" height="945" src="https://github.com/user-attachments/assets/95ad125b-be8a-4d80-bb8f-97b387152ed6"/>
 
 </div>
 
@@ -52,7 +48,7 @@ Modern Vehicle Rental Platform • Fleet Management • Online Booking
 <h3>Descripción</h3>
 
 <p>
-<strong>Paolo Rent a Car</strong> es una plataforma full-stack para la gestión de flotas de vehículos y reservas online.
+<strong>Paolo Rent a Car</strong> es una plataforma full-stack diseñada para la gestión de flotas de vehículos y reservas online.
 </p>
 
 <p>
@@ -126,19 +122,6 @@ La plataforma incluye un panel administrativo que permite gestionar vehículos, 
 
 <hr>
 
-<h3>Flujo de envío de email</h3>
-
-<ol>
-<li>Usuario envía formulario en el sitio</li>
-<li>Frontend valida y sanitiza datos</li>
-<li>Solicitud POST hacia Edge Function</li>
-<li>Edge Function aplica validaciones y rate limit</li>
-<li>Llamada a API de Resend</li>
-<li>Email entregado a Zoho Mail</li>
-</ol>
-
-<hr>
-
 <h3>Seguridad</h3>
 
 <ul>
@@ -152,70 +135,115 @@ La plataforma incluye un panel administrativo que permite gestionar vehículos, 
 
 <hr>
 
-<h3>Instalación</h3>
-
-<h4>Clonar repositorio</h4>
-
-<pre><code>
-git clone https://github.com/Voyapescar/Paolo-car
-cd Paolo-car
-npm install
-</code></pre>
-
-<h4>Variables de entorno</h4>
-
-<pre><code>
-VITE_SUPABASE_URL=your_url
-VITE_SUPABASE_ANON_KEY=your_key
-VITE_ADMIN_PASSWORD=your_admin_password
-</code></pre>
-
-<h4>Ejecutar proyecto</h4>
-
-<pre><code>
-npm run dev
-</code></pre>
-
-<hr>
-
 <h2 id="english">English</h2>
 
-<h3>Overview</h3>
+<h3>Description</h3>
 
 <p>
-<strong>Paolo Rent a Car</strong> is a modern full-stack platform for vehicle rental management and online booking.
+<strong>Paolo Rent a Car</strong> is a full-stack platform designed for vehicle fleet management and online booking.
 </p>
 
 <p>
-The system combines a React frontend with Supabase backend infrastructure and automated transactional email delivery.
+The system digitizes the entire rental process, allowing users to browse available vehicles, submit booking requests and receive automatic email confirmations.
 </p>
 
 <p>
-Administrators can dynamically manage vehicles, images and site configuration without modifying the codebase.
+The platform includes an administrative dashboard that allows vehicles, images and site configuration to be managed without modifying the codebase.
 </p>
 
 <hr>
 
-<h3>Tech Stack</h3>
+<h3>Main Features</h3>
+
+<h4>Fleet Management</h4>
 
 <ul>
-<li>React 19</li>
-<li>Vite</li>
-<li>Tailwind CSS</li>
-<li>Framer Motion</li>
-<li>React Router DOM</li>
-<li>Supabase (PostgreSQL + Storage + Edge Functions)</li>
-<li>Resend (Email Delivery)</li>
-<li>Zoho Mail</li>
-<li>Vercel Hosting</li>
-<li>Cloudflare DNS</li>
+<li>Full CRUD operations for vehicles</li>
+<li>Image management using Supabase Storage</li>
+<li>Availability control</li>
+<li>Dynamic content updates</li>
+</ul>
+
+<h4>Booking System</h4>
+
+<ul>
+<li>Validated booking form</li>
+<li>Date selection using datepicker</li>
+<li>Frontend and backend validation</li>
+<li>Automatic administrator notifications</li>
+</ul>
+
+<h4>Email Notifications</h4>
+
+<ul>
+<li>Transactional emails via Resend</li>
+<li>Delivered to Zoho Mail</li>
+<li>Automatic confirmation emails to customers</li>
 </ul>
 
 <hr>
 
-<h3>License</h3>
+<h3>Architecture</h3>
 
-<p>MIT License</p>
+<ul>
+<li><strong>Frontend:</strong> React 19 + Vite</li>
+<li><strong>UI:</strong> Tailwind CSS</li>
+<li><strong>Animations:</strong> Framer Motion</li>
+<li><strong>Routing:</strong> React Router DOM</li>
+<li><strong>Backend:</strong> Supabase (PostgreSQL)</li>
+<li><strong>Functions:</strong> Supabase Edge Functions (Deno)</li>
+<li><strong>Storage:</strong> Supabase Storage</li>
+<li><strong>Email:</strong> Resend</li>
+<li><strong>Mail Provider:</strong> Zoho Mail</li>
+<li><strong>Hosting:</strong> Vercel</li>
+<li><strong>DNS:</strong> Cloudflare</li>
+</ul>
+
+<hr>
+
+<h3>Admin Dashboard</h3>
+
+<ul>
+<li>URL: <code>/admin</code></li>
+<li>Password-based authentication</li>
+<li>Session stored in <code>sessionStorage</code></li>
+<li>Vehicle management</li>
+<li>Site configuration editing</li>
+<li>Image management</li>
+</ul>
+
+<hr>
+
+<h3>Security</h3>
+
+<ul>
+<li>Input validation and sanitization</li>
+<li>Frontend rate limiting</li>
+<li>Edge Function rate limiting</li>
+<li>Email, date and time validation</li>
+<li>Payload size limits</li>
+<li>Secrets stored in environment variables</li>
+</ul>
+
+<hr>
+
+<h2>Source Code & License</h2>
+
+<p>
+This repository is provided for demonstration and portfolio purposes.
+</p>
+
+<p>
+The production version of the platform contains proprietary components and infrastructure configuration that are not publicly distributed.
+</p>
+
+<p>
+Due to contractual agreements and security considerations, the complete production source code remains private.
+</p>
+
+<p>
+All rights reserved. Unauthorized use, distribution or reproduction of this software is prohibited without explicit permission from the author.
+</p>
 
 <hr>
 
@@ -223,5 +251,6 @@ Administrators can dynamically manage vehicles, images and site configuration wi
 
 <p>
 Cristóbal Valencia<br>
-Software Developer
+Software Developer<br>
+Chile
 </p>
